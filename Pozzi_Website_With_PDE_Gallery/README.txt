@@ -1,1 +1,0 @@
-Open index.html locally or upload all files to a GitHub Pages repository. Publications and official MMM/CPL URLs still need to be supplied. PDE gallery contains demonstration projects, not actual student submissions.

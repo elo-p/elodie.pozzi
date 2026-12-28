@@ -8,12 +8,31 @@ body{background:#fffefa;font-family:Arial,sans-serif;font-size:16px}h1,h2,h3{fon
 .feature p{margin:5px 0}
 .journal{color:#452466;font-weight:600}
 .invitation{margin:20px 0 0}
+/* About only: use the full content column, and keep words intact. */
+.about-copy p{max-width:none;text-align:start;-webkit-hyphens:none;hyphens:none;overflow-wrap:normal;word-break:normal}
+.about-copy .keep-word{white-space:nowrap}
+@media(min-width:760px){.about-copy p{text-align:justify}}
+
+/* Linked undergraduate programs */
+.programs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}
+.program{display:block;color:inherit;background:white;border:1px solid #dcd0e6;border-radius:10px;padding:20px;text-decoration:none}
+.program h3{margin:0;color:#452466;font-size:22px;display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.program h3 span{color:#714f8a;font:18px Arial,sans-serif}
+.program strong{display:block;border-top:1px solid #e9e1ef;margin:14px 0 8px;padding-top:14px;font-size:16px;line-height:1.4;color:#54336f}
+.about-copy .program p{text-align:left;font-size:15px;line-height:1.6;margin:0}
+.program:hover,.program:focus-visible{border-color:#714f8a;background:#fcf9ff}
+.program:focus-visible{outline:2px solid #54336f;outline-offset:3px}
+@media(min-width:931px){@supports(grid-template-rows:subgrid){.program{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0}}}
+@media(max-width:930px){.programs{grid-template-columns:1fr;gap:12px}.program strong{margin-top:10px;padding-top:10px}}
 </style></head><body><header><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="teaching.html">Teaching</a><a href="mentoring.html">Student Research & Mentoring</a></nav></header><section class="identity"><div><h1>Elodie Pozzi</h1><p class="affiliation">Associate Professor of Mathematics<br>Saint Louis University</p>
 </div></section><main>
-<h2>About</h2><p>My research lies in complex and harmonic analysis, with a particular focus on composition and weighted composition operators. My interests also extend to analysis on discrete and fractal structures. My interdisciplinary research draws on partial differential equations and inverse problems to address questions in electromagnetism and biomedical imaging, including how to reconstruct non-constant conductivity from boundary measurements using piecewise affine approximation.</p><p>At Saint Louis University, I co-founded and co-direct the <a href="https://sites.google.com/slu.edu/cpl/">Calderón Project Lab (CPL)</a> and <a href="https://mentoringmathminds.com">Mentoring Math Minds (MMM)</a>, two complementary initiatives designed to broaden undergraduate engagement in mathematical research.</p>
-<p>The Calderón Project Lab provides a collaborative research environment in which students investigate open-ended mathematical questions at the interface of analysis and its applications. Mentoring Math Minds combines sustained faculty mentorship, research experiences, and professional development to foster students’ mathematical independence, confidence, and sense of belonging within the mathematical community.</p>
-<p>Through these initiatives, I am particularly interested in developing sustainable pathways from undergraduate coursework to independent research, graduate studies, and careers in the mathematical sciences.</p><hr class="rule"><h2>Student projects</h2><div class="gallery-link"><h3><a href="pde-gallery.html">PDE Project Gallery</a></h3><p>Math 4570 — Partial Differential Equations<br>A collection of undergraduate projects developed under my supervision.</p><p><small>Fall 2026 · Gallery in preparation</small></p></div><hr class="rule"><section class="highlights">
-<h2>Recent work and talks</h2>
+<section class="about-copy" aria-labelledby="about-heading">
+<h2 id="about-heading">About</h2>
+<p>My research is primarily in complex and harmonic analysis and operator theory, with a particular interest in function spaces and composition and weighted composition operators. My recent work also includes the Corona problem for slice hyperholomorphic functions and questions related to superoscillations.</p>
+<p>I am interested in the interplay between geometry and analysis, including analysis on graphs and fractal structures. My interdisciplinary research involves elliptic partial differential equations and inverse problems motivated by questions in electromagnetism and biomedical imaging, including magnetic moment estimation and conductivity reconstruction.</p>
+</section>
+<hr class="rule"><section class="highlights" aria-labelledby="work-heading">
+<h2 id="work-heading">Recent Work</h2>
 <article class="feature">
 <p class="journal"><em>Advances in Mathematics</em> · 2026</p>
 <h3><a href="https://arxiv.org/abs/2608.12258">The Corona Problem for Slice Holomorphic Functions via the Matrix Corona Problem</a></h3>
@@ -24,7 +43,32 @@ body{background:#fffefa;font-family:Arial,sans-serif;font-size:16px}h1,h2,h3{fon
 <h3><a href="https://doi.org/10.1093/imrn/rnag107">The Corona problem for slice hyperholomorphic functions</a></h3>
 <p> with Fabrizio Colombo, Irene Sabadini, and Brett D. Wick.</p>
 </article>
-<p class="invitation"><strong>June 2027</strong> · Plenary Speaker at <a href="https://sites.google.com/view/acotca-2027/">ACOTCA 2027</a></p>
+</section>
+<hr class="rule">
+<section class="highlights" aria-labelledby="talks-heading">
+<h2 id="talks-heading">Recent Talks</h2>
+<p class="invitation"><strong>Upcoming · June 2027</strong> · Plenary Speaker at <a href="https://sites.google.com/view/acotca-2027/">ACOTCA 2027</a></p>
 <p class="invitation"><strong><time datetime="2026-12-01">December 1st, 2026</time></strong> · Speaker at the <a href="https://sites.google.com/view/eureca-seminar">European Complex Analysis Seminar</a> (EuReCa-Net, online)</p>
 </section>
+<section class="about-copy" aria-labelledby="mentoring-heading">
+<h2 id="mentoring-heading">Undergraduate Research and Mentoring</h2>
+<p>At Saint Louis University, I <span class="keep-word">co-founded</span> and <span class="keep-word">co-direct</span> Mentoring Math Minds (MMM) and the Calderón Project Lab (CPL). In 2026, I <span class="keep-word">co-organized</span> SpinM (Summer Program in Mathematics) with Dorsa Ghoreishi and Özlem Uğurlu.</p>
+<div class="programs">
+  <a class="program" href="https://ozlemugurlu.github.io/SpinM/index.html">
+    <h3>SpinM <span aria-hidden="true">↗</span></h3>
+    <strong>Explore mathematical research</strong>
+    <p>Discover mathematical research through a weeklong summer program of lectures, problem sessions, and <span class="keep-word">small-group</span> investigations.</p>
+  </a>
+  <a class="program" href="https://mentoringmathminds.com">
+    <h3>Mentoring Math Minds <span aria-hidden="true">↗</span></h3>
+    <strong>Grow as a mathematician</strong>
+    <p>Pursue research, develop mathematical independence, and prepare for future opportunities through sustained faculty mentorship, professional development, and a supportive community of peers.</p>
+  </a>
+  <a class="program" href="https://sites.google.com/slu.edu/cpl/">
+    <h3>Calderón Project Lab <span aria-hidden="true">↗</span></h3>
+    <strong>Investigate interdisciplinary problems</strong>
+    <p>Engage in collaborative research that brings together mathematical analysis and other disciplines to address problems arising in science and engineering.</p>
+  </a>
+</div>
+<p>Through these initiatives, I am particularly interested in developing sustainable pathways from undergraduate coursework to independent research, graduate studies, and careers in the mathematical sciences.</p></section><hr class="rule"><h2>Student projects</h2><div class="gallery-link"><h3><a href="pde-gallery.html">PDE Project Gallery</a></h3><p>Math 4570 — Partial Differential Equations<br>A collection of undergraduate projects developed under my supervision.</p><p><small>Fall 2026 · Gallery in preparation</small></p></div>
 </main><footer>Elodie Pozzi</footer></body></html>
